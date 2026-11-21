@@ -10,7 +10,8 @@
 # Build for the cluster (x86_64) from an Apple silicon laptop:
 #   docker buildx build --platform linux/amd64 -t pensiero/wordpress:php8.4-YYYYMMDD --push .
 # Never overwrite a tag: the charts run with imagePullPolicy IfNotPresent.
-FROM php:8.4.27-apache-trixie
+# PHP 8.4.28 since 2026-11-21, for the 19 November security release.
+FROM php:8.4.28-apache-trixie
 
 LABEL maintainer="oscar.fanelli@gmail.com"
 
